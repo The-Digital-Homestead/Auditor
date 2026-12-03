@@ -12,22 +12,22 @@ Date: 2026-12-02 · Edition: free · Setup: team
 ## Where I stand
 ```
 Renter  0 |----------------------------------------------| 100  Homesteader
-                                               ^ 80
+                                               ^ 73
 ```
 
-**Position: 80 / 100**
+**Position: 73 / 100**  (scored under version 1.1 rules)
 
 ## My ten scores
 | # | Principle | Score (0-4) | Why this score, in one line |
 |---|---|---|---|
-| 1 | Ours | 4 | Instructions, memory and outputs are plain Markdown, read daily outside the AI app |
-| 2 | Portable | 4 | Runbooks are files, and the same jobs already run on either of two agent tools |
+| 1 | Ours | 3 | Plain Markdown, read daily outside the AI app; no real app failure has tested it yet |
+| 2 | Portable | 3 | Runbooks are files and jobs run on either of two agent tools, by design rather than forced by a real failure |
 | 3 | System-agnostic | 3 | Workstation jobs run without the frontier model; planning has no tested second platform |
 | 4 | Open source | 3 | Open wherever we run it ourselves; a written reason covers the frontier tool, not every closed one |
 | 5 | Own hardware | 3 | A dedicated machine runs supporting jobs daily; the core workflow doesn't run there end to end yet |
 | 6 | Clean | 2 | Prices have one named home, but copies drift and no check catches a stray one |
 | 7 | Transparent | 4 | Every run logs, and a log recently showed why the machine sat idle |
-| 8 | Reliable | 4 | Judges check outputs against claims, and we watched them fail on purpose |
+| 8 | Reliable | 3 | Judges check outputs against claims; we watched them fail on purpose, which is a planted test, not a real failure |
 | 9 | Lockout resilience | 3 | Everything survives (a second copy, plus a weekly locked backup); no day worked with the account off |
 | 10 | Who's wagging | 2 | The records exist (journal, errors, inputs) but haven't been counted |
 
@@ -46,19 +46,19 @@ The Digital Homestead Auditor by MISC · Own Your Stack · free edition, CC BY 4
 ```yaml
 digital_homestead_audit:
   edition: public
-  version: "1.0"
+  version: "1.1"
   date: 2026-12-02
   stack_size_branch: team
-  homestead_position: 80
+  homestead_position: 73
   scores:
-    ours: 4
-    portable: 4
+    ours: 3
+    portable: 3
     system_agnostic: 3
     open_source: 3
     own_hardware: 3
     clean: 2
     transparent: 4
-    reliable: 4
+    reliable: 3
     lockout_resilience: 3
     whos_wagging: 2
 ```

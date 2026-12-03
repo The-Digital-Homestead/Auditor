@@ -21,7 +21,7 @@ Renter  0 |--------------------------------------------| 100  Homesteader
 A **Renter** works on someone else's land: the platform owns the tools, the records and the terms.
 A **Homesteader** owns the land, the tools and the records, and could move them tomorrow.
 
-**See how we scored ourselves, gaps included:** [`OUR_RESULT_2026-12-02.md`](OUR_RESULT_2026-12-02.md) (80 / 100).
+**See how we scored ourselves, gaps included:** [`OUR_RESULT_2026-12-02.md`](OUR_RESULT_2026-12-02.md) (73 / 100).
 
 ## What we measure
 Eight principles and two hard questions:
@@ -40,7 +40,8 @@ Eight principles and two hard questions:
 | 10 | Who's wagging | Is the AI working for you, or are you working for it? |
 
 Each answer is scored 0 to 4 by **evidence**, not confidence: 0 absent · 1 by habit · 2 written ·
-3 followed · 4 proven against a real failure. These are ideals; everyone is somewhere in between.
+3 followed · 4 proven by a real failure caught in normal work (a failure planted to test it scores 3).
+These are ideals; everyone is somewhere in between.
 
 ## What it never does
 - **Nothing leaves your machine.** The report stays with you, and nothing is sent to us or anyone else.
@@ -60,6 +61,10 @@ We also help firms build their own local stack: **The Digital Homestead Raising*
 ## License
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share it and adapt it, with credit to
 **MISC, The Digital Homestead**. See [`LICENSE.md`](LICENSE.md).
+
+## Version history
+- **1.1 (2026-12-03):** a score of 4 now needs a real failure, caught in normal work. A test or drill set up on purpose scores 3. Every question's "4 looks like" line was rewritten to match, and our own worked example was re-scored under the new rule (80 to 73). Why: the stricter rule is the honest one.
+- **1.0 (2026-12-02):** first public release.
 
 ---
 The Digital Homestead Auditor by MISC · Own Your Stack · drafted with our local AI stack, reviewed by a person.

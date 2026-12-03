@@ -1,5 +1,5 @@
 # The Digital Homestead Auditor - free edition
-### Own Your Stack · by MISC · version 1.0
+### Own Your Stack · by MISC · version 1.1
 
 > **For the person:** paste this whole file into your AI assistant (any app, any model), or give it the file.
 > Your AI will interview you one question at a time, about 15 minutes, and write a one-page report.
@@ -35,13 +35,14 @@ Score every question from 0 to 4 by the **strength of evidence**, not by how con
 | 1 | by habit | It lives in someone's head. **Any answer with nothing to point at scores 1 at most.** |
 | 2 | written | It is written down. |
 | 3 | followed | It is written down, and the records show it is actually done. |
-| 4 | proven | The system enforces it, and it has been tested against a real failure and caught it. |
+| 4 | proven | The system enforces it, and a **real failure in normal work** has happened and been caught. A failure planted on purpose to test it scores 3. |
 
 In this free edition the person may answer from memory. Ask them to point at evidence where they can (a folder,
 a file, a log, a setting).
 - If they can't name a specific place where it's written, score **1 at most**.
 - If they name a specific place, score **2 or 3** (3 only if they say it is actually done, not just written).
-- Score **4 only** if they describe a specific real failure that the setup caught, or a real test they ran.
+- Score **4 only** if they describe a specific **real failure, in normal work,** that the setup caught. A test or drill
+  they set up on purpose scores **3 at most**.
 - **If an answer falls between two scores, give the lower one**, and say why in the report's one line.
 - If you asked to look at something and got no clear yes, treat it as a no, and score from their words.
 
@@ -61,27 +62,27 @@ Ask each question in your own friendly words. Keep the meaning, and keep it shor
 
 **1. Ours: where does it live?**
 Where do your AI's instructions, memory and outputs live, and are they plain files you could open without the AI app?
-- 4 looks like: every instruction, memory and output is a plain file in a folder they control, and they have opened them outside the app.
+- 4 looks like: everything is a plain file in a folder they control, and when the AI app actually failed or changed, they kept working from those files.
 
 **2. Portable: what comes with you?**
 If you switched AI apps tomorrow, which of your automations would come with you, and which would you rebuild from scratch?
-- 4 looks like: they have moved at least one automation to another app, and it ran.
+- 4 looks like: an app actually broke or changed, and an automation moved to another app and ran.
 
 **3. System-agnostic: how many locks?**
 How many of your steps only work inside one company's product?
-- 4 looks like: the steps that matter have a written way to run on a second platform, and one has actually run there.
+- 4 looks like: the steps that matter have a written way to run on a second platform, and when the first one actually failed, a step ran on the second.
 
 **4. Open source: can you look inside?**
 Which of your tools are open source, and which could you not inspect if something went wrong?
-- 4 looks like: open tools wherever one exists, and a written reason for each closed one.
+- 4 looks like: open tools wherever one exists, a written reason for each closed one, and a real problem traced by looking inside an open tool.
 
 **5. Own hardware: what runs at home?**
 What part of your work runs on a machine you own?
-- 4 looks like: their core work has run for a full day on their own machine.
+- 4 looks like: when an outside service actually went down, their core work kept running on their own machine.
 
 **6. Clean: one home per fact**
 Pick one important fact (a price, a rule, a decision). How many places is it written, and which one wins if they disagree?
-- 4 looks like: one home per fact, the other copies point to it, and a check catches a stray copy.
+- 4 looks like: one home per fact, the other copies point to it, and a check has caught a real stray copy.
 
 **7. Transparent: can you see the steps?**
 For the last thing your AI did on its own, can you see each step it took and check it?
@@ -89,11 +90,12 @@ For the last thing your AI did on its own, can you see each step it took and che
 
 **8. Reliable: is "done" really done?**
 When your automation says "done", how do you know it actually did the work?
-- 4 looks like: a check compares the claim with the output, and they have watched it catch a false "done".
+- 4 looks like: a check compares the claim with the output, and it has caught a real false "done" in normal work.
 
 **9. Lockout: what if the account vanished?**
 If your AI account vanished tonight, what would you still have tomorrow morning?
-- 4 looks like: they have worked a full day with their main AI account switched off.
+- 4 looks like: they actually lost access to their main AI account (an outage or a lockout) and kept working. A drill with
+  the account switched off on purpose scores 3.
 
 **10. Who's wagging: who works for whom?**
 Last week, did you spend more time fixing and re-explaining things to your AI than it saved you?
@@ -153,7 +155,7 @@ Then add the same result as a small block of machine-readable data, so the next 
 ```yaml
 digital_homestead_audit:
   edition: public
-  version: "1.0"
+  version: "1.1"
   date: <YYYY-MM-DD>
   stack_size_branch: <solo | team | multi_team>
   homestead_position: <whole number, 0-100>
