@@ -63,6 +63,7 @@ We also help firms build their own local stack: **The Digital Homestead Raising*
 **MISC, The Digital Homestead**. See [`LICENSE.md`](LICENSE.md).
 
 ## Version history
+- **1.2 (2026-12-03):** question 10, "Who's wagging", asks a better question. It no longer weighs time spent fixing against time saved. It asks whether you reach the outcome you meant to when you start a task, and whether the same problems keep coming back after they were fixed or explained. Why: going round in circles shows who's working for whom better than a stopwatch does. Our worked example's question 10 was re-read under the new wording (score unchanged at 2, total still 73).
 - **1.1 (2026-12-03):** a score of 4 now needs a real failure, caught in normal work. A test or drill set up on purpose scores 3. Every question's "4 looks like" line was rewritten to match, and our own worked example was re-scored under the new rule (80 to 73). Why: the stricter rule is the honest one.
 - **1.0 (2026-12-02):** first public release.
 

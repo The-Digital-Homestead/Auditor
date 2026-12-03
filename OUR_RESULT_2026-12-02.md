@@ -15,7 +15,7 @@ Renter  0 |----------------------------------------------| 100  Homesteader
                                                ^ 73
 ```
 
-**Position: 73 / 100**  (scored under version 1.1 rules)
+**Position: 73 / 100**  (scored under version 1.2 rules)
 
 ## My ten scores
 | # | Principle | Score (0-4) | Why this score, in one line |
@@ -29,11 +29,11 @@ Renter  0 |----------------------------------------------| 100  Homesteader
 | 7 | Transparent | 4 | Every run logs, and a log recently showed why the machine sat idle |
 | 8 | Reliable | 3 | Judges check outputs against claims; we watched them fail on purpose, which is a planted test, not a real failure |
 | 9 | Lockout resilience | 3 | Everything survives (a second copy, plus a weekly locked backup); no day worked with the account off |
-| 10 | Who's wagging | 2 | The records exist (journal, errors, inputs) but haven't been counted |
+| 10 | Who's wagging | 2 | Problems that came back are logged and some are now stopped by code, but tasks aren't checked against what we meant to get |
 
 ## The one move that would shift me furthest toward Homesteader
-Count who's wagging from the records already kept: take the last 10 sessions, and set the minutes spent directing
-and repairing against the work produced. Then add one check that flags a stray copy of the quote prices before a
+Check who's wagging against the records already kept: write down what each task was meant to produce before it
+starts, check it at the end, and mark every problem that comes back after it was fixed. Then add one check that flags a stray copy of the quote prices before a
 person has to notice it.
 
 ## What this free edition does not show
@@ -46,7 +46,7 @@ The Digital Homestead Auditor by MISC · Own Your Stack · free edition, CC BY 4
 ```yaml
 digital_homestead_audit:
   edition: public
-  version: "1.1"
+  version: "1.2"
   date: 2026-12-02
   stack_size_branch: team
   homestead_position: 73

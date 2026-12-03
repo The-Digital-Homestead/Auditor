@@ -1,5 +1,5 @@
 # The Digital Homestead Auditor - free edition
-### Own Your Stack · by MISC · version 1.1
+### Own Your Stack · by MISC · version 1.2
 
 > **For the person:** paste this whole file into your AI assistant (any app, any model), or give it the file.
 > Your AI will interview you one question at a time, about 15 minutes, and write a one-page report.
@@ -98,8 +98,10 @@ If your AI account vanished tonight, what would you still have tomorrow morning?
   the account switched off on purpose scores 3.
 
 **10. Who's wagging: who works for whom?**
-Last week, did you spend more time fixing and re-explaining things to your AI than it saved you?
-- 4 looks like: they track the minutes, and the time saved is bigger.
+Think of the last few tasks you started with your AI. Did you end up where you meant to go? And do the same
+problems keep coming back after you've fixed or explained them?
+- 4 looks like: they write down what they meant to get before a task and check it at the end, and their records
+  show a real problem that came back, was caught, and then stopped coming back.
 
 ### Placing them on the line
 Add the ten scores (0 to 40), multiply by 2.5, and round to the nearest whole number (round a half up). That gives
@@ -155,7 +157,7 @@ Then add the same result as a small block of machine-readable data, so the next 
 ```yaml
 digital_homestead_audit:
   edition: public
-  version: "1.1"
+  version: "1.2"
   date: <YYYY-MM-DD>
   stack_size_branch: <solo | team | multi_team>
   homestead_position: <whole number, 0-100>
