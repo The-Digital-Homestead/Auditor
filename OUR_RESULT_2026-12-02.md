@@ -7,7 +7,7 @@ plus AI sessions and local AI agents on one dedicated workstation. The gaps are 
 ---
 
 # The Digital Homestead Auditor - my result
-Date: 2026-12-02 · Edition: free · Setup: team
+Date: 2026-12-02 · Edition: public (free) · Setup: team
 
 ## Where I stand
 ```
@@ -15,7 +15,9 @@ Renter  0 |----------------------------------------------| 100  Homesteader
                                                ^ 73
 ```
 
-**Position: 73 / 100**  (scored under version 1.2 rules)
+**Position: 73 / 100**  (scored under version 1.3 rules)
+75 is the ceiling for a new setup: a 4 needs a real failure, caught over time.
+This number maps holes in the process, not performance. Every setup has holes; finding them is the point.
 
 ## My ten scores
 | # | Principle | Score (0-4) | Why this score, in one line |
@@ -46,7 +48,7 @@ The Digital Homestead Auditor by MISC · Own Your Stack · free edition, CC BY 4
 ```yaml
 digital_homestead_audit:
   edition: public
-  version: "1.2"
+  version: "1.3"
   date: 2026-12-02
   stack_size_branch: team
   homestead_position: 73

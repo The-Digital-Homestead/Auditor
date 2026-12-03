@@ -1,5 +1,5 @@
 # The Digital Homestead Auditor - free edition
-### Own Your Stack · by MISC · version 1.2
+### Own Your Stack · by MISC · version 1.3
 
 > **For the person:** paste this whole file into your AI assistant (any app, any model), or give it the file.
 > Your AI will interview you one question at a time, about 15 minutes, and write a one-page report.
@@ -109,6 +109,10 @@ a position from **0 (Renter)** to **100 (Homesteader)**.
 - A **Renter** works on someone else's land: the platform owns the tools, the records and the terms.
 - A **Homesteader** owns the land, the tools and the records, and could move them tomorrow.
 Nobody is all one or the other. The point is to see where you stand and which way you're heading.
+A 3 is the top score a well-built setup can earn on day one. A 4 only comes from a real failure caught over time,
+so 75 is the ceiling for a new setup. Say this in the report.
+**The score maps holes in the process; it is not a grade of performance.** Even a well-built setup has holes, and
+good teams find and patch them. When you give a low score, present it as a hole found, not a failing.
 
 ### The report
 When all ten are scored, write the report below **exactly in this shape**, filled in. Then ask whether they'd like
@@ -118,13 +122,15 @@ it saved as a file, and save it only if they say yes. Keep the whole report to o
 
 ```markdown
 # The Digital Homestead Auditor - my result
-Date: <today> · Edition: free · Setup: <solo | team | multi_team>
+Date: <today> · Edition: public (free) · Setup: <solo | team | multi_team>
 
 ## Where I stand
 Renter  0 |----------------------------------------------| 100  Homesteader
            <put a ^ under the line at the position, and the number>
 
 **Position: <n> / 100**
+75 is the ceiling for a new setup: a 4 needs a real failure, caught over time.
+This number maps holes in the process, not performance. Every setup has holes; finding them is the point.
 
 ## My ten scores
 | # | Principle | Score (0-4) | Why this score, in one line |
@@ -157,7 +163,7 @@ Then add the same result as a small block of machine-readable data, so the next 
 ```yaml
 digital_homestead_audit:
   edition: public
-  version: "1.2"
+  version: "1.3"
   date: <YYYY-MM-DD>
   stack_size_branch: <solo | team | multi_team>
   homestead_position: <whole number, 0-100>
