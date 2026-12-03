@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/digital_homestead_square_1024.png" alt="The Digital Homestead - Own Your Stack - by MISC" width="420"></p>
+<p align="center"><img src="digital_homestead_square_1024.png" alt="The Digital Homestead - Own Your Stack - by MISC" width="420"></p>
 
 # The Digital Homestead Auditor
 **Own Your Stack.** A free, 15-minute check of how much of your AI setup you actually own.
@@ -21,7 +21,7 @@ Renter  0 |--------------------------------------------| 100  Homesteader
 A **Renter** works on someone else's land: the platform owns the tools, the records and the terms.
 A **Homesteader** owns the land, the tools and the records, and could move them tomorrow.
 
-**See how we scored ourselves, gaps included:** [`example/OUR_RESULT_2026-12-02.md`](example/OUR_RESULT_2026-12-02.md) (80 / 100).
+**See how we scored ourselves, gaps included:** [`OUR_RESULT_2026-12-02.md`](OUR_RESULT_2026-12-02.md) (80 / 100).
 
 ## What we measure
 Eight principles and two hard questions:
